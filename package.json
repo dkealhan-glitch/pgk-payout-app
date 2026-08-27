@@ -1,0 +1,12 @@
+{
+  "name": "pgk-payout-app",
+  "version": "1.0.0",
+  "description": "Online PGK Voucher Portal (demo)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
